@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**margonzh/margonzh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Side projects, experiments with AI and data, and the small tools I build to think through product problems.
 
-Here are some ideas to get you started:
+### Toolbox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Lifecycle & CRM` · `CleverTap` · `Firebase` · `SQL / Athena` · `Looker` · `GA4` · `Piano` · `A/B testing` · `Cohort analysis` · `Figma`
+
+### Off the clock
+
+Always curious, always iterating · 🐈 Cat person
+
+### Say hi
+
+[LinkedIn](https://www.linkedin.com/in/marianagonzalezh/) · ✉️ your.email@example.com
