@@ -12,4 +12,4 @@ Always curious, always iterating · 🐈 Cat person
 
 ### Say hi
 
-[LinkedIn](https://www.linkedin.com/in/marianagonzalezh/) · ✉️ your.email@example.com
+[LinkedIn](https://www.linkedin.com/in/marianagonzalezh/) · ✉️ margonzhdez@gmail.com
